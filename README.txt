@@ -29,3 +29,7 @@ Requirements: Python with numpy, pandas, scipy and scikit-learn. R with survival
   Cluster.R reads Radiotherapy_panel.csv (29 features in 237 samples from 79 patients). 
   Each row has a patient ID and a label for the sampling time (1 = BRT, 2 = DRT, 3 = ART).
   It groups features by their trends across the three time points and writes output.csv (cluster and three time-point Z-scores per feature) and RT_Cluster_1_trend.tiff, RT_Cluster_2_trend.tiff and RT_Cluster_3_trend.tiff in this folder.
+
+License and citation
+  The R and Python scripts in this repository are licensed under the MIT License. The data files (.csv) in this repository are licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+  If you use the data or code for non-commercial research, please cite the associated article.
