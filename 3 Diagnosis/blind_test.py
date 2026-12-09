@@ -16,7 +16,7 @@ Output: result for train, test, and validation (optional) cohort
 
 """
 
-from blind_test_utils_v4 import *
+from blind_test_utils import *
 from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.neural_network import MLPClassifier
@@ -33,7 +33,7 @@ standardization = True
 folds = 5  # number of folds for cross validation, 5 for default, can be changed to other values
 repeat_num = 20  # number of repeats for cross validation, 20 for default, can be changed to other values
 cutoff = 0.50  # cutoff for classification, 0.5 for default, can be changed to other values
-data_path = "/Users/pangxinyan/Desktop/Available data and code/3 Diagnose/Diagnosis_panel.csv"
+data_path = "Diagnosis_panel.csv"
 
 
 def get_param_grid(clf_name):
